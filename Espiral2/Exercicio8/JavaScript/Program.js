@@ -1,7 +1,7 @@
 import prompt from 'prompt-sync';
 let ler = prompt();
 
-console.log("Informe a quantidade de cada tamanho do açai e o valor do cupom, se houver:");
+console.log("Informe a quantidade de cada tamanho do açaí e o valor do cupom, se houver:");
 let qtdPequeno = Number(ler());
 let qtdMedio = Number(ler());
 let qtdGrande = Number(ler());

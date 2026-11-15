@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Informe a quantidade de cada tamanho do açai e o valor do cupom, se houver:");
+        Console.WriteLine("Informe a quantidade de cada tamanho do açaí e o valor do cupom, se houver:");
         int qtdPequeno = int.Parse(Console.ReadLine() ?? "");
         int qtdMedio = int.Parse(Console.ReadLine() ?? "");
         int qtdGrande = int.Parse(Console.ReadLine() ?? "");

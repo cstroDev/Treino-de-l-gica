@@ -5,7 +5,7 @@ class Program {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Informe a quantidade de cada tamanho do açai e o valor do cupom, se houver:");
+        System.out.println("Informe a quantidade de cada tamanho do açaí e o valor do cupom, se houver:");
         int qtdPequeno = sc.nextInt();
         int qtdMedio = sc.nextInt();
         int qtdGrande = sc.nextInt();

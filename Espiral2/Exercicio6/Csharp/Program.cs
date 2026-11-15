@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Informe a quantidade em Kg:");
+        Console.WriteLine("Informe a quantidade em kg:");
         double kg = double.Parse(Console.ReadLine() ?? "");
 
         double gramas = kg * 1000;
