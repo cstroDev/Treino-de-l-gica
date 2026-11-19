@@ -1,0 +1,1 @@
+print("Para ter sucesso, preciso ter:\n- Disciplina\n- Disciplina\n- Disciplina")

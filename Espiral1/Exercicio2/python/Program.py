@@ -1,0 +1,1 @@
+print("Goku: toc toc\nVegeta: quem é?\nGoku: Kaio\nVegeta: Quem?\nGoku: Acertou! POW!")
