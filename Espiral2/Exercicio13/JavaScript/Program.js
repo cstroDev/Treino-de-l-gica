@@ -4,6 +4,6 @@ let ler = prompt();
 console.log("Informe um número:");
 let n = Number(ler());
 
-let par = n == 2 || n == 4 || n == 6 || n == 8 || n == 10;
+let par = n % 2 == 0;
 
 console.log(`Número é par? ${par}`);

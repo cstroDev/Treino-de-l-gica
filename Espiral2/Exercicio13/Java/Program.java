@@ -8,7 +8,7 @@ class Program {
         System.out.println("Informe um número:");
         int n = sc.nextInt();
 
-        boolean par = n == 2 || n == 4 || n == 6 || n == 8 || n == 10;
+        boolean par = n % 2 == 0;
         
         System.out.printf("Número é par? %b", par);
         
